@@ -1,0 +1,57 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background container */
+.app-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1a0033, #003366);
+}
+
+/* Clock box */
+.clock-box {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px cyan;
+  backdrop-filter: blur(10px);
+}
+
+/* Time text */
+.time {
+  color: cyan;
+  font-size: 4rem;
+  text-shadow: 0 0 20px cyan;
+}
+
+/* Date text */
+.date {
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* Toggle button */
+.toggle-btn {
+  background: cyan;
+  border: none;
+  color: #000;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.toggle-btn:hover {
+  background: #00ffffaa;
+  transform: scale(1.05);
+}
